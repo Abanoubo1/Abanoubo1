@@ -41,6 +41,16 @@
 
 <br>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Abanoubo1/Abanoubo1/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
+
+<br>
+
 ## 📊 GitHub Stats
 
 <div align="center">
