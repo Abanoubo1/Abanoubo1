@@ -23,11 +23,11 @@
 
 |  |  |
 |:---|:---|
-| 🔭 **بشتغل حالياً على** | مشاريع WordPress / Full-Stack لعملاء AWCODEO |
-| 🌱 **بتعلم دلوقتي** | AI / Machine Learning |
-| 👯 **محتاج تعاون في** | مشاريع React / Next.js مفتوحة المصدر |
-| 🧩 **بعمل كمان** | WordPress Plugins مخصصة |
-| 💬 **اسألني في** | WordPress, PHP, React, Next.js, TypeScript |
+| 🔭 <h4>بشتغل حالياً على</h4> | <h4>مشاريع WordPress / Full-Stack لعملاء AWCODEO</h4> |
+| 🌱 <h4>بتعلم دلوقتي</h4> | <h4>AI / Machine Learning</h4> |
+| 👯 <h4>محتاج تعاون في</h4> | <h4>مشاريع React / Next.js مفتوحة المصدر</h4> |
+| 🧩 <h4>بعمل كمان</h4> | <h4>WordPress Plugins مخصصة</h4> |
+| 💬 <h4>اسألني في</h4> | <h4>WordPress, PHP, React, Next.js, TypeScript</h4> |
 
 <br>
 
