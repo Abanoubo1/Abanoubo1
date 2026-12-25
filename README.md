@@ -6,7 +6,7 @@
 
 ### Software Engineer&nbsp;|&nbsp;WordPress Developer&nbsp;|&nbsp;Founder @AWCODEO
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&height=30&lines=Building+clean+%26+fast+web+experiences;WordPress+%2B+Modern+JavaScript+Stack;Always+shipping%2C+always+learning" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=720&height=35&lines=Building+clean+%26+fast+web+experiences;WordPress+%2B+Modern+JS+Stack;Always+shipping%2C+always+learning" alt="Typing SVG" />
 
 <br>
 
@@ -23,13 +23,15 @@
 
 أبني مواقع ومنصات ويب احترافية باستخدام **WordPress** وتقنيات **JavaScript** الحديثة، وأدير وكالتي الرقمية **AWCODEO** اللي بتقدم حلول ويب متكاملة للعملاء.
 
-```
-🔭  بشتغل حالياً على   : مشاريع WordPress / Full-Stack لعملاء AWCODEO
-🌱  بتعلم دلوقتي       : AI / Machine Learning
-👯  محتاج تعاون في     : مشاريع React / Next.js مفتوحة المصدر
-🧩  بعمل كمان          : WordPress Plugins مخصصة
-💬  اسألني في          : WordPress, PHP, React, Next.js, TypeScript
-```
+<br>
+
+|  |  |
+|:---|:---|
+| 🔭 **بشتغل حالياً على** | مشاريع WordPress / Full-Stack لعملاء AWCODEO |
+| 🌱 **بتعلم دلوقتي** | AI / Machine Learning |
+| 👯 **محتاج تعاون في** | مشاريع React / Next.js مفتوحة المصدر |
+| 🧩 **بعمل كمان** | WordPress Plugins مخصصة |
+| 💬 **اسألني في** | WordPress, PHP, React, Next.js, TypeScript |
 
 <br>
 
@@ -47,12 +49,12 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abanoubo1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00C9FF&icon_color=7F00FF&text_color=c9d1d9&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abanoubo1&layout=compact&hide_border=true&bg_color=0d1117&title_color=00C9FF&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abanoubo1&show_icons=true&border_color=30363d&bg_color=0d1117&title_color=00C9FF&icon_color=7F00FF&text_color=c9d1d9&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abanoubo1&layout=compact&border_color=30363d&bg_color=0d1117&title_color=00C9FF&text_color=c9d1d9" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=Abanoubo1&hide_border=true&background=0D1117&ring=7F00FF&fire=00C9FF&currStreakLabel=00C9FF" />
+<img src="https://streak-stats.demolab.com/?user=Abanoubo1&background=0D1117&border=30363D&stroke=30363D&ring=7F00FF&fire=00C9FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=00C9FF&sideLabels=8B949E&dates=8B949E" />
 
 </div>
 
