@@ -61,3 +61,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Abanoubo1&color=00C9FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
+
+
+<br>
+
+<div align="center">⭐ Thanks for stopping by — feel free to explore my repos!</div>
