@@ -72,11 +72,22 @@
 
 ## 🌐 Connect with Me
 
-<!--
-  هحط هنا أيقونات التواصل لما تديني الروابط (LinkedIn, X/Twitter, Email, الموقع الشخصي...).
-  مثال الشكل النهائي:
-  <a href="LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
--->
+<div align="center">
+
+<a href="https://www.linkedin.com/in/abanoub-wagih-73a230217/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/awcodeo/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://www.facebook.com/people/Awcodeo/61597546414407/" target="_blank">
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+<a href="https://abanoubdev.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
 
 <br>
 
